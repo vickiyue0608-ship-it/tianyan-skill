@@ -1,0 +1,28 @@
+{
+  "name": "company-risk",
+  "version": "1.0.0",
+  "description": "Playwright 自动化测试与爬虫示例",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --ui",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:debug": "npx playwright test --debug",
+    "codegen": "npx playwright codegen",
+    "crawl": "npx ts-node --transpile-only crawl-demo.ts",
+    "crawl:simple": "npx ts-node --transpile-only simple-crawler.ts",
+    "screenshot": "npx ts-node --transpile-only screenshot-demo.ts",
+    "js-crawl": "node js-crawler.js",
+    "dev": "npx playwright test --ui"
+  },
+  "keywords": ["playwright", "automation", "testing", "crawler"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
